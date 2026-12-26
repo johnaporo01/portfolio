@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get VoiceLane | John Paul A. Aporo</title>
+<meta name="description" content="Separates app sound, so the screen reader voice stays on the phone while the music plays on the speaker.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'DM Sans', sans-serif; background: #f5f2ed; color: #0f0f0f; line-height: 1.7; }
+  main { max-width: 640px; margin: 0 auto; padding: 3rem 1.25rem; }
+  h1 { font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 3rem; line-height: 1.1; margin: 1.5rem 0 1rem; }
+  h2 { font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 1.5rem; margin: 2.5rem 0 0.8rem; }
+  p, ol { color: #3a3530; margin-bottom: 1rem; }
+  ol { padding-left: 1.4rem; }
+  li { margin-bottom: 0.5rem; }
+  [hidden] { display: none !important; }
+  a { color: #a93a20; }
+  .btn { display: block; width: 100%; padding: 1rem 1.5rem; background: #0f0f0f; color: #faf8f5; border: 2px solid #0f0f0f; font: 600 1rem 'DM Sans', sans-serif; text-align: center; text-decoration: none; cursor: pointer; margin: 1.5rem 0 1rem; }
+  .btn:hover { background: #a93a20; border-color: #a93a20; }
+  .btn[aria-disabled="true"] { opacity: 0.6; }
+  :focus-visible { outline: 3px solid #a93a20; outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <a href="./#apps">Back to all apps</a>
+  <h1>VoiceLane</h1>
+  <p>Separates app sound, so the screen reader voice stays on the phone while the music plays on the speaker.</p>
+  <p id="version">Checking the latest version.</p>
+  <button id="get" class="btn" type="button">Download VoiceLane</button>
+  <p id="status" role="status"></p>
+  <noscript><p>This download needs JavaScript. Please turn it on, then reload the page.</p></noscript>
+  <h2>How to install</h2>
+  <ol>
+    <li>Open the downloaded file.</li>
+    <li>If Android asks, allow your browser to install apps, then choose Install.</li>
+    <li>After this, VoiceLane checks for updates by itself.</li>
+  </ol>
+  <p>Developed by John Paul Aporo.</p>
+</main>
+<script>
+const BASE = 'https://voicelane-releases.vercel.app';
+const button = document.getElementById('get');
+const statusText = document.getElementById('status');
+const versionText = document.getElementById('version');
+let busy = false;
+
+async function latest() {
+  const r = await fetch(BASE + '/version.json', { cache: 'no-store' });
+  if (!r.ok) throw new Error('version');
+  return r.json();
+}
+
+latest().then(v => { versionText.textContent = 'Latest version: ' + v.versionName + ', for Android.'; })
+  .catch(() => { versionText.textContent = 'For Android.'; });
+
+button.addEventListener('click', async () => {
+  if (busy) return;
+  busy = true;
+  button.setAttribute('aria-disabled', 'true');
+  statusText.textContent = 'Downloading. Please wait.';
+  try {
+    const v = await latest();
+    const parts = await Promise.all(v.parts.map(async p => {
+      const r = await fetch(new URL(p, BASE));
+      if (!r.ok) throw new Error('part');
+      return r.arrayBuffer();
+    }));
+    let blob = new Blob(parts);
+    if (v.gzip) blob = await new Response(blob.stream().pipeThrough(new DecompressionStream('gzip'))).blob();
+    const data = await blob.arrayBuffer();
+    const hash = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', data)), b => b.toString(16).padStart(2, '0')).join('');
+    if (hash !== v.sha256) throw new Error('checksum');
+    const url = URL.createObjectURL(new Blob([data], { type: 'application/vnd.android.package-archive' }));
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'VoiceLane-' + v.versionName + '.apk';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+    statusText.textContent = 'Done. VoiceLane ' + v.versionName + ' is in your Downloads.';
+  } catch (e) {
+    statusText.textContent = 'The download did not finish. Check your internet, then try again.';
+  }
+  busy = false;
+  button.removeAttribute('aria-disabled');
+});
+</script>
+</body>
+</html>

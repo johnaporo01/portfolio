@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get Agapay | John Paul A. Aporo</title>
+<meta name="description" content="An AI assistant for Android that can reply to messages and control the phone by command, using the AI service you choose.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'DM Sans', sans-serif; background: #f5f2ed; color: #0f0f0f; line-height: 1.7; }
+  main { max-width: 640px; margin: 0 auto; padding: 3rem 1.25rem; }
+  h1 { font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 3rem; line-height: 1.1; margin: 1.5rem 0 1rem; }
+  h2 { font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 1.5rem; margin: 2.5rem 0 0.8rem; }
+  p, ol { color: #3a3530; margin-bottom: 1rem; }
+  ol { padding-left: 1.4rem; }
+  li { margin-bottom: 0.5rem; }
+  [hidden] { display: none !important; }
+  a { color: #a93a20; }
+  .btn { display: block; width: 100%; padding: 1rem 1.5rem; background: #0f0f0f; color: #faf8f5; border: 2px solid #0f0f0f; font: 600 1rem 'DM Sans', sans-serif; text-align: center; text-decoration: none; cursor: pointer; margin: 1.5rem 0 1rem; }
+  .btn:hover { background: #a93a20; border-color: #a93a20; }
+  .btn[aria-disabled="true"] { opacity: 0.6; }
+  :focus-visible { outline: 3px solid #a93a20; outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <a href="./#apps">Back to all apps</a>
+  <h1>Agapay</h1>
+  <p>An AI assistant for Android that can reply to messages and control the phone by command, using the AI service you choose.</p>
+  <p id="version">Checking the latest version.</p>
+  <a id="get" class="btn" hidden>Download Agapay</a>
+  <p id="status" role="status"></p>
+  <noscript><p>This download needs JavaScript. Please turn it on, then reload the page.</p></noscript>
+  <h2>How to install</h2>
+  <ol>
+    <li>Open the downloaded file.</li>
+    <li>If Android asks, allow your browser to install apps, then choose Install.</li>
+    <li>After this, Agapay checks for updates by itself.</li>
+  </ol>
+  <p>Developed by John Paul Aporo.</p>
+</main>
+<script>
+const LATEST = 'https://bx4u783jgosjc2aw.public.blob.vercel-storage.com/agapay/latest.json';
+const link = document.getElementById('get');
+const versionText = document.getElementById('version');
+
+fetch(LATEST, { cache: 'no-store' }).then(r => {
+  if (!r.ok) throw new Error('version');
+  return r.json();
+}).then(v => {
+  if (new URL(v.url).origin !== new URL(LATEST).origin) throw new Error('address');
+  link.href = v.url;
+  link.textContent = 'Download Agapay ' + v.versionName;
+  link.hidden = false;
+  versionText.textContent = 'Latest version: ' + v.versionName + ', for Android.';
+}).catch(() => {
+  versionText.textContent = 'The latest version could not be loaded. Check your internet, then reload this page.';
+});
+</script>
+</body>
+</html>

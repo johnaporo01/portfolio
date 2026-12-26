@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>John Paul A. Aporo, LPT | Educator &amp; Accessibility Specialist</title>
+<meta name="description" content="John Paul A. Aporo is an educator, accessibility specialist, and prompt engineer based in Bohol, Philippines. Helping people access technology that works for them.">
+<meta property="og:title" content="John Paul A. Aporo, LPT | Educator &amp; Accessibility Specialist">
+<meta property="og:description" content="Educator, Accessibility Specialist, and Prompt Engineer based in Bohol, Philippines.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_PH">
+<meta name="twitter:title" content="John Paul A. Aporo, LPT | Educator &amp; Accessibility Specialist">
+<meta name="twitter:description" content="Educator, Accessibility Specialist, and Prompt Engineer based in Bohol, Philippines.">
+<meta property="og:url" content="https://john-paul-aporo.netlify.app/">
+<meta property="og:image" content="https://john-paul-aporo.netlify.app/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://john-paul-aporo.netlify.app/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://john-paul-aporo.netlify.app/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "John Paul A. Aporo",
+  "url": "https://john-paul-aporo.netlify.app/",
+  "email": "johnaporo02@gmail.com",
+  "telephone": "+639951906130",
+  "jobTitle": "Licensed Professional Teacher (LPT) & Accessibility Specialist",
+  "description": "Educator, Accessibility Specialist, and Prompt Engineer based in Bohol, Philippines. Helping people access technology that works for them.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Dagohoy",
+    "addressRegion": "Bohol",
+    "addressCountry": "PH"
+  },
+  "worksFor": {
+    "@type": "CollegeOrUniversity",
+    "name": "BIT International College"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "BIT International College",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Tagbilaran City",
+      "addressRegion": "Bohol",
+      "addressCountry": "PH"
+    }
+  },
+  "sameAs": [
+    "https://linkedin.com/in/johnpaulaporo",
+    "https://youtube.com/@tiktilaokstories"
+  ],
+  "knowsAbout": [
+    "Assistive Technology",
+    "Screen Readers",
+    "NVDA",
+    "Accessibility Training",
+    "Prompt Engineering",
+    "English Language Teaching",
+    "Digital Literacy",
+    "Virtual Assistant Training"
+  ]
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0f0f0f;
+    --paper: #f5f2ed;
+    --accent: #c8472a;
+    --mid: #3a3530;
+    --light: #e8e3dc;
+    --white: #faf8f5;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* ── Skip Link ── */
+  .skip-link {
+    position: absolute;
+    top: -100%;
+    left: 1rem;
+    background: var(--accent);
+    color: var(--white);
+    padding: 0.6rem 1.2rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+    z-index: 9999;
+    transition: top 0.2s;
+  }
+  .skip-link:focus { top: 1rem; }
+
+  /* ── Nav ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 2rem;
+    background: rgba(245, 242, 237, 0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--light);
+  }
+
+  .nav-logo {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.1rem;
+    color: var(--ink);
+    text-decoration: none;
+    letter-spacing: 0.01em;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+
+  .nav-links a {
+    text-decoration: none;
+    color: var(--mid);
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--accent); }
+
+  /* ── Hero ── */
+  .hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 6rem 2rem 4rem;
+    max-width: 1100px;
+    margin: 0 auto;
+    gap: 4rem;
+  }
+
+  .hero-text { animation: fadeUp 0.8s ease both; }
+
+  .hero-eyebrow {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1.2rem;
+    padding: 0.3rem 0.8rem;
+    border: 1px solid var(--accent);
+    border-radius: 2px;
+  }
+
+  .lpt-badge {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--white);
+    background: var(--accent);
+    padding: 0.25rem 0.7rem;
+    border-radius: 2px;
+    margin-left: 0.6rem;
+    vertical-align: middle;
+    position: relative;
+    top: -1px;
+  }
+
+  .hero-name {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(2.8rem, 6vw, 4.5rem);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.5rem;
+    color: var(--ink);
+  }
+
+  .hero-name em {
+    font-style: italic;
+    color: var(--accent);
+  }
+
+  .hero-tagline {
+    font-size: 1.05rem;
+    color: var(--mid);
+    font-weight: 300;
+    line-height: 1.7;
+    margin-bottom: 1.8rem;
+    max-width: 420px;
+  }
+
+  .hero-cta {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    display: inline-block;
+    padding: 0.85rem 2rem;
+    background: var(--ink);
+    color: var(--white);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    transition: all 0.2s;
+    border: 2px solid var(--ink);
+  }
+
+  .btn-primary:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+  }
+
+  .btn-outline {
+    display: inline-block;
+    padding: 0.85rem 2rem;
+    background: transparent;
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    border: 2px solid var(--ink);
+    transition: all 0.2s;
+  }
+
+  .btn-outline:hover {
+    background: var(--ink);
+    color: var(--white);
+  }
+
+  .hero-visual {
+    animation: fadeUp 0.8s 0.2s ease both;
+    position: relative;
+  }
+
+  .hero-card {
+    background: var(--white);
+    border: 1px solid var(--light);
+    padding: 2.5rem;
+    position: relative;
+  }
+
+  .hero-card::before {
+    content: '';
+    position: absolute;
+    top: 8px; left: 8px;
+    right: -8px; bottom: -8px;
+    border: 1px solid var(--light);
+    z-index: -1;
+  }
+
+  .stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .stat { border-left: 3px solid var(--accent); padding-left: 1rem; }
+
+  .stat-number {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2.2rem;
+    color: var(--ink);
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: 0.78rem;
+    color: var(--mid);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-top: 0.3rem;
+  }
+
+  .tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.7rem;
+    background: var(--light);
+    color: var(--mid);
+    border-radius: 2px;
+  }
+
+  /* ── Section Base ── */
+  section {
+    padding: 5rem 2rem;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.8rem;
+  }
+
+  .section-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 1rem;
+  }
+
+  .section-sub {
+    font-size: 1rem;
+    color: var(--mid);
+    font-weight: 300;
+    max-width: 520px;
+    line-height: 1.7;
+    margin-bottom: 3rem;
+  }
+
+  .divider {
+    width: 100%;
+    height: 1px;
+    background: var(--light);
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  /* ── About ── */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: start;
+  }
+
+  .about-body {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: var(--ink);
+    font-weight: 300;
+    max-width: 65ch;
+  }
+
+  .about-body p + p { margin-top: 1.2rem; }
+
+  .about-details { display: flex; flex-direction: column; gap: 1.5rem; }
+
+  .detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--light);
+  }
+
+  .detail-item:last-child { border-bottom: none; }
+
+  .detail-label {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--mid);
+  }
+
+  .detail-value {
+    font-size: 0.95rem;
+    color: var(--ink);
+  }
+
+  .detail-value a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  /* ── Services ── */
+  #services { background: var(--ink); color: var(--white); max-width: 100%; padding: 5rem 2rem; }
+
+  .services-inner { max-width: 1100px; margin: 0 auto; }
+
+  #services .section-title { color: var(--white); }
+  #services-label { color: rgba(255,255,255,0.6); }
+  #services-title { color: var(--white); margin-bottom: 3rem; }
+  #services .section-sub { color: rgba(255,255,255,0.5); }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .service-card {
+    padding: 2.5rem 2rem;
+    background: var(--ink);
+    transition: background 0.2s;
+    cursor: default;
+  }
+
+  .service-card:hover { background: #1a1a1a; }
+
+  .service-number {
+    font-family: 'DM Serif Display', serif;
+    font-size: 3rem;
+    color: rgba(255,255,255,0.08);
+    line-height: 1;
+    margin-bottom: 1.5rem;
+  }
+
+  .service-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 0.8rem;
+    letter-spacing: 0.02em;
+  }
+
+  .service-desc {
+    font-size: 0.88rem;
+    color: rgba(255,255,255,0.5);
+    line-height: 1.7;
+    font-weight: 300;
+  }
+
+  /* ── Works ── */
+  .works-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .work-card {
+    background: var(--white);
+    border: 1px solid var(--light);
+    padding: 2rem;
+    transition: transform 0.3s cubic-bezier(0.23,1,0.32,1), box-shadow 0.3s cubic-bezier(0.23,1,0.32,1);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .work-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s;
+  }
+
+  .work-card:hover { transform: translateY(-5px) scale(1.02); box-shadow: 0 20px 48px rgba(0,0,0,0.13), 0 2px 8px rgba(200,71,42,0.07); }
+  .work-card:hover::after { transform: scaleX(1); }
+
+  .work-type {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.8rem;
+  }
+
+  .work-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.3rem;
+    line-height: 1.3;
+    margin-bottom: 0.8rem;
+    color: var(--ink);
+  }
+
+  .work-desc {
+    font-size: 0.88rem;
+    color: var(--mid);
+    line-height: 1.7;
+    font-weight: 300;
+    margin-bottom: 1.5rem;
+  }
+
+  .work-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .work-link:hover { color: var(--accent); }
+  .work-link::after { content: '→' / ''; transition: transform 0.2s; }
+  .work-link:hover::after { transform: translateX(4px); }
+
+  /* ── Credentials ── */
+  .creds-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+  }
+
+  .cred-group-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 2px solid var(--ink);
+  }
+
+  .cred-list { list-style: none; display: flex; flex-direction: column; gap: 1rem; }
+
+  .cred-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--light);
+  }
+
+  .cred-item:last-child { border-bottom: none; }
+
+  .cred-name {
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: var(--ink);
+  }
+
+  .cred-org {
+    font-size: 0.8rem;
+    color: var(--mid);
+    font-weight: 300;
+  }
+
+  /* ── Contact ── */
+  #contact { background: var(--accent); max-width: 100%; padding: 5rem 2rem; }
+
+  .contact-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+  }
+
+  #contact .section-label { color: rgba(255,255,255,0.7); }
+  #contact .section-title { color: var(--white); }
+  #contact .section-sub { color: rgba(255,255,255,0.7); margin-bottom: 0; }
+
+  .contact-links { display: flex; flex-direction: column; gap: 1rem; }
+
+  .contact-link {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.2rem 1.5rem;
+    background: rgba(255,255,255,0.12);
+    color: var(--white);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+    border: 1px solid rgba(255,255,255,0.2);
+  }
+
+  .contact-link:hover { background: rgba(255,255,255,0.12); transform: translateX(6px); box-shadow: -3px 0 0 var(--accent); }
+
+  .contact-link-label {
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    opacity: 0.6;
+    display: block;
+    margin-bottom: 0.1rem;
+  }
+
+  /* ── Footer ── */
+  footer {
+    padding: 4rem 2rem;
+    text-align: center;
+    font-size: 0.78rem;
+    color: var(--mid);
+    border-top: 1px solid var(--light);
+  }
+
+  /* ── Animations ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s cubic-bezier(0.23,1,0.32,1), transform 0.6s cubic-bezier(0.23,1,0.32,1);
+    overflow: visible;
+    will-change: opacity, transform;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ── Mobile ── */
+  @media (max-width: 768px) {
+    nav { padding: 1rem 1.2rem; }
+    .nav-links { gap: 1.2rem; }
+    .nav-links a { font-size: 0.75rem; }
+
+    .hero {
+      grid-template-columns: 1fr;
+      padding: 5rem 1.2rem 3rem;
+      gap: 2.5rem;
+    }
+
+    .hero-visual { order: -1; }
+    .hero-card { padding: 0; }
+    .stat-grid { grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+    section { padding: 3.5rem 1.2rem; }
+
+    .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+
+    .creds-grid { grid-template-columns: 1fr; gap: 2rem; }
+
+    .contact-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+
+    #services { padding: 3.5rem 1.2rem; }
+    #contact { padding: 3.5rem 1.2rem; }
+  }
+
+  /* ── Hamburger ── */
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: 4px;
+    background: none;
+    border: none;
+  }
+  .hamburger:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 3px;
+  }
+
+  .hamburger span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background: var(--ink);
+    transition: all 0.3s;
+  }
+  .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .hamburger.open span:nth-child(2) { opacity: 0; }
+  .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+  @media (max-width: 768px) {
+    .hamburger { display: flex; }
+    .nav-links {
+      display: none;
+      position: fixed;
+      top: 60px; left: 0; right: 0;
+      background: rgba(245,242,237,0.98);
+      flex-direction: column;
+      padding: 1.5rem 2rem;
+      gap: 1.2rem;
+      border-bottom: 1px solid var(--light);
+      backdrop-filter: blur(10px);
+      z-index: 99;
+    }
+    .nav-links.open { display: flex; }
+    .nav-links a { font-size: 0.95rem; }
+  }
+
+  @media (max-width: 768px) {
+    .hero { grid-template-columns: 1fr; padding-top: 5rem; }
+    .hero-visual { order: -1; }
+    .hero-photo { max-width: 340px; margin: 0 auto; }
+  }
+
+  .hero-photo { width: 100%; height: auto; display: block; }
+  .service-desc { color: rgba(255,255,255,0.78); }
+  #contact .section-label, #contact .section-sub { color: #fff; }
+  .contact-link { background: rgba(0,0,0,0.14); }
+  .contact-link:hover { background: rgba(0,0,0,0.24); }
+  .contact-link-label { opacity: 1; }
+  section { scroll-margin-top: 60px; }
+  a:focus-visible, button:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .reveal { opacity: 1; transform: none; }
+  }
+</style>
+<noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
+</head>
+<body>
+
+<!-- Nav -->
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<nav>
+  <a href="#" class="nav-logo">John Paul Aporo, LPT</a>
+  <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="nav-links" role="list">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#apps">Apps</a></li>
+    <li><a href="#works">Works</a></li>
+    <li><a href="#credentials">Credentials</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<main id="main-content">
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <span class="hero-eyebrow">LPT · Educator &amp; Specialist</span>
+    <h1 class="hero-name">John Paul<br><em>A. Aporo</em> <span class="lpt-badge">LPT</span></h1>
+    <p class="hero-tagline">
+      Licensed Professional Teacher. Accessibility trainer. Prompt engineer. Based in Bohol, Philippines.
+      Bridging technology and the people who need it most, practically, not theoretically.
+    </p>
+    <div class="hero-cta">
+      <a href="#works" class="btn-primary">View Works</a>
+      <a href="#contact" class="btn-outline">Get in Touch</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-card" style="padding:0;overflow:hidden;">
+      <img src="photo.jpg" width="712" height="829" alt="Portrait of John Paul A. Aporo in a black suit, tie, and glasses" class="hero-photo">
+    </div>
+    <div class="stat-grid" style="margin-top:1.5rem;">
+      <div class="stat">
+        <div class="stat-number">150+</div>
+        <div class="stat-label">Students Taught</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">4+</div>
+        <div class="stat-label">Years Tutoring</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">40+</div>
+        <div class="stat-label">Workshop Participants</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">7</div>
+        <div class="stat-label">Certifications</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- About -->
+<section id="about">
+  <div class="about-grid reveal">
+    <div>
+      <p class="section-label">About</p>
+      <h2 class="section-title">The person behind the work</h2>
+      <div class="about-body">
+        <p>
+          Licensed Professional Teacher. Accessibility trainer. Prompt engineer. The work started with visually impaired learners in Bohol
+          and expanded from there: assistive tech, screen reader training, digital literacy for people who actually need it to function, not just to keep up.
+        </p>
+        <p>
+          Not a theorist. Trained under Resources for the Blind, Inc. and DICT Region VII. Published writer. Award-winning.
+          Has been inside the classroom, inside the workshop, and inside the screen reader doing the actual work.
+        </p>
+        <p>
+          Now teaching at the College of Health Professions of BIT International College, and building Android apps on the side. Based in Bohol, Philippines. Open to remote work worldwide and on-site roles within Bohol, Cebu, and nearby provinces.
+        </p>
+      </div>
+    </div>
+    <div class="about-details">
+      <div class="detail-item">
+        <span class="detail-label">Currently Teaching</span>
+        <span class="detail-value">College of Health Professions<br>BIT International College</span>
+      </div>
+      <div class="detail-item">
+        <span class="detail-label">Education</span>
+        <span class="detail-value">BSEd, Major in English<br>BIT International College, Tagbilaran City, Bohol</span>
+      </div>
+      <div class="detail-item">
+        <span class="detail-label">Location</span>
+        <span class="detail-value">Caluasan, Dagohoy, Bohol, Philippines</span>
+      </div>
+      <div class="detail-item">
+        <span class="detail-label">Email</span>
+        <span class="detail-value"><a href="mailto:johnaporo02@gmail.com">johnaporo02@gmail.com</a></span>
+      </div>
+      <div class="detail-item">
+        <span class="detail-label">LinkedIn</span>
+        <span class="detail-value"><a href="https://linkedin.com/in/johnpaulaporo" target="_blank" rel="noopener noreferrer">linkedin.com/in/johnpaulaporo</a></span>
+      </div>
+      <div class="detail-item">
+        <span class="detail-label">Availability</span>
+        <span class="detail-value">Open to remote work worldwide and on-site roles within Bohol, Cebu, and nearby provinces. Responds within 24 hours.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- Services -->
+<section id="services">
+  <div class="services-inner">
+    <p class="section-label" id="services-label">What I Do</p>
+    <h2 class="section-title" id="services-title">Services</h2>
+    <div class="services-grid reveal">
+      <div class="service-card">
+        <div class="service-number" aria-hidden="true">01</div>
+        <h3 class="service-title">Accessibility &amp; AT Training</h3>
+        <div class="service-desc">Hands-on training in NVDA, screen readers, and adaptive software for visually impaired learners and the educators who work with them.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-number" aria-hidden="true">02</div>
+        <h3 class="service-title">Virtual Assistant Training</h3>
+        <div class="service-desc">Practical VA training covering tools, client communication, task management, and job acquisition, built for real work, not just theory.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-number" aria-hidden="true">03</div>
+        <h3 class="service-title">Prompt Engineering</h3>
+        <div class="service-desc">Designing and structuring AI prompts that consistently produce accurate, useful outputs across ChatGPT, Claude, Gemini, and other major models.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-number" aria-hidden="true">04</div>
+        <h3 class="service-title">English Tutoring</h3>
+        <div class="service-desc">One-on-one English language instruction for learners across age groups, covering grammar, writing, communication, and academic English.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-number" aria-hidden="true">05</div>
+        <h3 class="service-title">Academic Writing Consultation</h3>
+        <div class="service-desc">Editing, proofreading, and structural guidance for academic papers across multiple disciplines. Works with students and professionals on a per-project basis.</div>
+      </div>
+      <div class="service-card">
+        <div class="service-number" aria-hidden="true">06</div>
+        <h3 class="service-title">Digital Literacy Training</h3>
+        <div class="service-desc">Workshop facilitation covering Google Workspace, productivity platforms, and foundational computer literacy for diverse learner groups.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Apps -->
+<section id="apps">
+  <p class="section-label">Built by John Paul</p>
+  <h2 class="section-title">Apps</h2>
+  <p class="section-sub">Personal software projects, designed and developed independently.</p>
+  <div class="works-grid reveal">
+    <div class="work-card">
+      <div class="work-type">Audio Game</div>
+      <h3 class="work-title">Roadwing</h3>
+      <p class="work-desc">An Android game on real places, played by sound. Fly real airliners over the real world, or explore real streets in Street Life. Playable with a screen reader.</p>
+      <a href="https://lipad-flight.vercel.app/" target="_blank" rel="noopener noreferrer" class="work-link">Get Roadwing</a>
+    </div>
+    <div class="work-card">
+      <div class="work-type">Accessibility and Audio</div>
+      <h3 class="work-title">VoiceLane</h3>
+      <p class="work-desc">Separates app sound, so the screen reader voice stays on the phone while the music plays on the speaker.</p>
+      <a href="voicelane.html" class="work-link">Get VoiceLane</a>
+    </div>
+    <div class="work-card">
+      <div class="work-type">Music Player</div>
+      <h3 class="work-title">Waxcut</h3>
+      <p class="work-desc">A music player that keeps playing even when the app is closed. Made to work well with screen readers.</p>
+      <a href="https://sonora-music-player-theta.vercel.app/" target="_blank" rel="noopener noreferrer" class="work-link">Get Waxcut</a>
+    </div>
+    <div class="work-card">
+      <div class="work-type">Mobile Utility</div>
+      <h3 class="work-title">BandPilot</h3>
+      <p class="work-desc">Mobile signal and Wi-Fi tools for Android, made to work well with screen readers.</p>
+      <a href="https://bandpilot-updates.vercel.app/" target="_blank" rel="noopener noreferrer" class="work-link">Get BandPilot</a>
+    </div>
+    <div class="work-card">
+      <div class="work-type">AI Assistant</div>
+      <h3 class="work-title">Agapay</h3>
+      <p class="work-desc">An AI assistant for Android that can reply to messages and control the phone by command, using the AI service you choose.</p>
+      <a href="agapay.html" class="work-link">Get Agapay</a>
+    </div>
+    <div class="work-card">
+      <div class="work-type">Remote Control</div>
+      <h3 class="work-title">RemoteLink</h3>
+      <p class="work-desc">Lets one Android phone control another using a shared code, and only when the other phone says yes.</p>
+      <a href="https://remotelink-apk.vercel.app/" target="_blank" rel="noopener noreferrer" class="work-link">Get RemoteLink</a>
+    </div>
+    <div class="work-card">
+      <div class="work-type">Education</div>
+      <h3 class="work-title">Exam Lockdown</h3>
+      <p class="work-desc">An Android app that opens online exams in their own window, with notifications for replies from the teacher.</p>
+      <a href="https://exam-lockdown-android.vercel.app/" target="_blank" rel="noopener noreferrer" class="work-link">Get Exam Lockdown</a>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- Works -->
+<section id="works">
+  <p class="section-label">Works & Resources</p>
+  <h2 class="section-title">Reference Guides</h2>
+  <p class="section-sub">Personal reference materials compiled from original research, official documentation, and hands-on experience.</p>
+  <div class="works-grid reveal">
+    <div class="work-card">
+      <div class="work-type">PDF Guide</div>
+      <h3 class="work-title">Virtual Assistant Personal Reference Guide</h3>
+      <p class="work-desc">Complete VA guide for visually impaired users using NVDA on Windows. Covers Google Workspace, NVDA shortcuts, client acquisition, and professional communication.</p>
+    </div>
+    <div class="work-card">
+      <div class="work-type">PDF Guide</div>
+      <h3 class="work-title">Learning HTML: Beginner's Reference Guide</h3>
+      <p class="work-desc">From zero to first web page. Covers structure, text, links, images, tables, forms, semantic HTML5, and a complete tag reference, with real code examples throughout.</p>
+    </div>
+    <div class="work-card">
+      <div class="work-type">PDF Guide</div>
+      <h3 class="work-title">AI Prompting: Complete Reference Guide</h3>
+      <p class="work-desc">2026 edition. Covers zero-shot, few-shot, chain-of-thought, role prompting, prompt chaining, context engineering, and ready-to-use templates for real work.</p>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:2.5rem;">
+    <a href="https://drive.google.com/drive/folders/16uyGEFtSeolsq-XLlj9fE-JW5J15JSt5" target="_blank" rel="noopener noreferrer" class="btn-primary">View All on Google Drive</a>
+  </div>
+</section>
+
+
+<div class="divider"></div>
+
+<!-- Writing Credits -->
+<section id="writing">
+  <p class="section-label">Creative Work</p>
+  <h2 class="section-title">Writing Credits</h2>
+  <p class="section-sub">Published fiction, scripts, and guest contributions across print and digital platforms.</p>
+  <div class="works-grid reveal">
+    <div class="work-card">
+      <div class="work-type">Published Anthology</div>
+      <h3 class="work-title">Sleepless Nights</h3>
+      <p class="work-desc">Guest author in a national anthology of English and Filipino poetry, essays, and short stories. Edited by Harold Patrick Mercado and published via Raket.PH.</p>
+      <a href="https://www.raket.ph/iampatrickmercado/products/sleepless-nights-e-book" target="_blank" rel="noopener noreferrer" class="work-link">View Sleepless Nights</a>
+    </div>
+    <div class="work-card">
+      <div class="work-type">YouTube Script</div>
+      <h3 class="work-title">Hilakbot TV: Pinoy Horror Stories</h3>
+      <p class="work-desc">Story contributor for one of the Philippines' leading Filipino horror narration channels. Entry: "Isinumpang Kwento Mula sa Impyerno."</p>
+      <a href="https://youtu.be/-Yfz98IXoQg" target="_blank" rel="noopener noreferrer" class="work-link">Watch on Hilakbot TV</a>
+    </div>
+    <div class="work-card">
+      <div class="work-type">YouTube Script</div>
+      <h3 class="work-title">TikTilaok Stories</h3>
+      <p class="work-desc">Horror scriptwriter for TikTilaok Stories, a Filipino supernatural narration channel covering aswang, engkanto, anting-anting, and other Filipino folklore.</p>
+      <a href="https://youtube.com/@tiktilaokstories" target="_blank" rel="noopener noreferrer" class="work-link">Visit TikTilaok Stories</a>
+    </div>
+    <div class="work-card">
+      <div class="work-type">YouTube Script</div>
+      <h3 class="work-title">Boy Kapre Aswang Diary</h3>
+      <p class="work-desc">Script contributor for Boy Kapre Aswang Diary, a Filipino horror narration channel focused on aswang stories and Philippine supernatural lore.</p>
+      <a href="https://youtube.com/@boykapreaswangdiary8236" target="_blank" rel="noopener noreferrer" class="work-link">Visit Boy Kapre</a>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- Credentials -->
+<section id="credentials">
+  <p class="section-label">Background</p>
+  <h2 class="section-title">Credentials</h2>
+  <div class="creds-grid reveal">
+    <div>
+      <h3 class="cred-group-title">Certifications & Training</h3>
+      <ul class="cred-list">
+        <li class="cred-item">
+          <span class="cred-name">Licensure Examination for Teachers (LET) Passer</span>
+          <span class="cred-org">Professional Regulation Commission, 2026</span>
+        </li>
+        <li class="cred-item">
+          <span class="cred-name">Soft Skills Training</span>
+          <span class="cred-org">Resources for the Blind, Inc., 2026</span>
+        </li>
+        <li class="cred-item">
+          <span class="cred-name">Teachers Accessibility Training</span>
+          <span class="cred-org">Resources for the Blind, Inc., 2025</span>
+        </li>
+        <li class="cred-item">
+          <span class="cred-name">AI and Basic Web Design Training</span>
+          <span class="cred-org">Resources for the Blind, Inc., 2025</span>
+        </li>
+        <li class="cred-item">
+          <span class="cred-name">Advanced Computer Training</span>
+          <span class="cred-org">DICT Region VII, 2024</span>
+        </li>
+        <li class="cred-item">
+          <span class="cred-name">Training of All Trainers</span>
+          <span class="cred-org">Resources for the Blind, Inc., 2023</span>
+        </li>
+        <li class="cred-item">
+          <span class="cred-name">Public Speaking Training</span>
+          <span class="cred-org">JPMorgan Chase, 2021</span>
+        </li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="cred-group-title">Awards & Recognition</h3>
+      <ul class="cred-list">
+        <li class="cred-item">
+          <span class="cred-name">Winning Essay, Nihongojin Essay Open Call</span>
+          <span class="cred-org">Published, National, 2025</span>
+        </li>
+        <li class="cred-item">
+          <span class="cred-name">Guest Author, Sleepless Nights Anthology</span>
+          <span class="cred-org">Published, National, 2025</span>
+        </li>
+        <li class="cred-item">
+          <span class="cred-name">2nd Runner-Up, National Festival of Talents Quiz Bee</span>
+          <span class="cred-org">National, 2020</span>
+        </li>
+        <li class="cred-item">
+          <span class="cred-name">Champion, Regional Festival of Talents Quiz Bee</span>
+          <span class="cred-org">Regional, 2019</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="contact-inner">
+    <div>
+      <p class="section-label">Get in Touch</p>
+      <h2 class="section-title" style="color:var(--white)">Let's work together.</h2>
+      <p class="section-sub">Open to remote VA work, accessibility training, tutoring, academic writing consultation, and prompt engineering projects. Send an email with your project or inquiry in the subject line and I'll get back to you shortly.</p>
+    </div>
+    <div class="contact-links reveal">
+      <a href="mailto:johnaporo02@gmail.com" class="contact-link">
+        <span>
+          <span class="contact-link-label">Email</span>
+          johnaporo02@gmail.com
+        </span>
+      </a>
+      <a href="tel:+639951906130" class="contact-link">
+        <span>
+          <span class="contact-link-label">Phone</span>
+          0995-190-6130
+        </span>
+      </a>
+      <a href="https://linkedin.com/in/johnpaulaporo" target="_blank" rel="noopener noreferrer" class="contact-link">
+        <span>
+          <span class="contact-link-label">LinkedIn</span>
+          linkedin.com/in/johnpaulaporo
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <p>© 2026 John Paul A. Aporo, Caluasan, Dagohoy, Bohol, Philippines</p>
+</footer>
+
+<script>
+  // Hamburger toggle
+  var hamburger = document.getElementById('hamburger');
+  var navLinks = document.getElementById('nav-links');
+  if (hamburger && navLinks) {
+    hamburger.addEventListener('click', function() {
+      var isOpen = navLinks.classList.toggle('open');
+      hamburger.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', isOpen);
+      hamburger.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+    });
+  }
+
+  // Auto-close hamburger nav when a link is clicked
+  document.querySelectorAll('.nav-links a').forEach(function(link) {
+    link.addEventListener('click', function() {
+      if (navLinks) navLinks.classList.remove('open');
+      if (hamburger) {
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+        hamburger.setAttribute('aria-label', 'Open navigation menu');
+      }
+    });
+  });
+
+  // Reveal on scroll
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.05 });
+    revealEls.forEach(function(el) { observer.observe(el); });
+  } else {
+    revealEls.forEach(function(el) { el.classList.add('visible'); });
+  }
+</script>
+</body>
+</html>
