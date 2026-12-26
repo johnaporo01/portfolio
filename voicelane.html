@@ -2,43 +2,35 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Get VoiceLane | John Paul A. Aporo</title>
-<meta name="description" content="Separates app sound, so the screen reader voice stays on the phone while the music plays on the speaker.">
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
-<style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: 'DM Sans', sans-serif; background: #f5f2ed; color: #0f0f0f; line-height: 1.7; }
-  main { max-width: 640px; margin: 0 auto; padding: 3rem 1.25rem; }
-  h1 { font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 3rem; line-height: 1.1; margin: 1.5rem 0 1rem; }
-  h2 { font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 1.5rem; margin: 2.5rem 0 0.8rem; }
-  p, ol { color: #3a3530; margin-bottom: 1rem; }
-  ol { padding-left: 1.4rem; }
-  li { margin-bottom: 0.5rem; }
-  [hidden] { display: none !important; }
-  a { color: #a93a20; }
-  .btn { display: block; width: 100%; padding: 1rem 1.5rem; background: #0f0f0f; color: #faf8f5; border: 2px solid #0f0f0f; font: 600 1rem 'DM Sans', sans-serif; text-align: center; text-decoration: none; cursor: pointer; margin: 1.5rem 0 1rem; }
-  .btn:hover { background: #a93a20; border-color: #a93a20; }
-  .btn[aria-disabled="true"] { opacity: 0.6; }
-  :focus-visible { outline: 3px solid #a93a20; outline-offset: 3px; }
-</style>
+<meta name="description" content="VoiceLane for Android keeps the screen reader voice on the phone while music plays on the speaker.">
+<meta name="theme-color" content="#143f35">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+<script>document.documentElement.className = 'js';</script>
 </head>
 <body>
-<main>
-  <a href="./#apps">Back to all apps</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="home-link" href="/">John Paul Aporo</a>
+  </div>
+</header>
+<main class="page">
   <h1>VoiceLane</h1>
-  <p>Separates app sound, so the screen reader voice stays on the phone while the music plays on the speaker.</p>
+  <p>VoiceLane keeps the screen reader voice on the phone while music plays on the speaker.</p>
   <p id="version">Checking the latest version.</p>
-  <button id="get" class="btn" type="button">Download VoiceLane</button>
+  <button id="get" class="button" type="button">Download VoiceLane</button>
   <p id="status" role="status"></p>
-  <noscript><p>This download needs JavaScript. Please turn it on, then reload the page.</p></noscript>
+  <noscript><p>This download needs JavaScript. Turn it on, then reload the page.</p></noscript>
   <h2>How to install</h2>
   <ol>
     <li>Open the downloaded file.</li>
     <li>If Android asks, allow your browser to install apps, then choose Install.</li>
     <li>After this, VoiceLane checks for updates by itself.</li>
   </ol>
-  <p>Developed by John Paul Aporo.</p>
+  <p><a href="/#apps">See all apps</a></p>
 </main>
 <script>
 const BASE = 'https://voicelane-releases.vercel.app';
